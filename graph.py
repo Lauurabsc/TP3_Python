@@ -12,3 +12,4 @@ def ajouter_arete (d, noeud1, noeud2):
     if noeud2 not in d[noeud1]:
         d[noeud1].append(noeud2)
 
+#Update !
